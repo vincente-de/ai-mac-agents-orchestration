@@ -1,0 +1,35 @@
+2026-11-27 13:03:27,689 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:03:28,858 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:03:34,061 STARTED system open_application
+2026-11-27 13:03:34,258 COMPLETED system open_application
+2026-11-27 13:03:35,109 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:03:54,237 STARTED system set_volume
+2026-11-27 13:03:54,494 COMPLETED system set_volume
+2026-11-27 13:04:43,931 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:04:44,315 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:04:46,586 STARTED file list_workspace
+2026-11-27 13:04:46,597 COMPLETED file list_workspace
+2026-11-27 13:05:53,134 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:05:53,786 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:05:55,168 STARTED system open_application
+2026-11-27 13:05:55,308 COMPLETED system open_application
+2026-11-27 13:05:55,701 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:06:09,660 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:06:10,309 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:06:11,577 STARTED system open_application
+2026-11-27 13:06:11,661 COMPLETED system open_application
+2026-11-27 13:06:54,737 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:06:55,351 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:06:56,705 STARTED system open_application
+2026-11-27 13:06:56,795 COMPLETED system open_application
+2026-11-27 13:08:52,173 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:08:52,822 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:08:54,135 STARTED system open_application
+2026-11-27 13:08:54,282 COMPLETED system open_application
+2026-11-27 13:09:10,287 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:09:11,036 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 13:09:12,223 STARTED system open_application
+2026-11-27 13:09:12,429 COMPLETED system open_application
+2026-11-27 17:33:09,011 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-27 18:07:50,081 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base.en/revision/main "HTTP/1.1 200 OK"
+2026-11-27 18:12:54,891 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base.en/revision/main "HTTP/1.1 200 OK"
